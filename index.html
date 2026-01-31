@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uganda Primary Grading System (PLE)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PLE Grading System</h1>
+        
+        <div class="input-group">
+            <label for="english">English</label>
+            <input type="number" id="english" placeholder="Enter marks (0-100)" min="0" max="100">
+        </div>
+
+        <div class="input-group">
+            <label for="mathematics">Mathematics</label>
+            <input type="number" id="mathematics" placeholder="Enter marks (0-100)" min="0" max="100">
+        </div>
+
+        <div class="input-group">
+            <label for="science">Science</label>
+            <input type="number" id="science" placeholder="Enter marks (0-100)" min="0" max="100">
+        </div>
+
+        <div class="input-group">
+            <label for="sst">Social Studies (SST)</label>
+            <input type="number" id="sst" placeholder="Enter marks (0-100)" min="0" max="100">
+        </div>
+
+        <button onclick="calculateResults()">Calculate Grade</button>
+
+        <div id="results" class="results">
+            <div class="result-item">
+                <span class="result-label">English:</span>
+                <span id="res-english" class="result-value">-</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Mathematics:</span>
+                <span id="res-math" class="result-value">-</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Science:</span>
+                <span id="res-science" class="result-value">-</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">SST:</span>
+                <span id="res-sst" class="result-value">-</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Aggregate:</span>
+                <span id="res-aggregate" class="result-value">-</span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Division:</span>
+                <span id="res-division" class="division-badge">-</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            Primary Leaving Examination (PLE) Standards
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
